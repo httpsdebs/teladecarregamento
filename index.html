@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Vitrine de loaders em CSS com prévia ao vivo e código pronto para copiar.">
+  <title>Tela de Carregamento</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="top"><div class="wrap nav"><a class="brand" href="./">Tela de Carregamento</a><nav aria-label="Navegação principal"><a href="#laboratorio">Laboratório</a><a href="./Projeto%20JS/tab_geral.html">Exercício de origem</a></nav></div></header>
+  <main class="wrap"><section class="hero" aria-labelledby="title"><p class="kicker">Laboratório de CSS</p><h1 id="title">Tela de carregamento</h1><p>Escolha uma animação, ajuste a velocidade e copie o HTML e CSS da prévia.</p><div><a class="button" href="#laboratorio">Experimentar loaders</a></div></section><section class="section" id="laboratorio"><h2>Laboratório</h2><div class="controls"><label>Estilo<select id="style"><option value="ring">Anel</option><option value="dots">Pontos</option><option value="bars">Barras</option><option value="pulse">Pulso</option></select></label><label>Velocidade <output id="speed-label" for="speed">1×</output><input id="speed" type="range" min="0.5" max="2" step="0.1" value="1"></label></div><div class="grid"><div class="panel stage"><div id="preview"></div><button type="button" id="pause" class="secondary" aria-pressed="false">Pausar animação</button></div><div class="panel"><label for="code">HTML e CSS</label><textarea rows="13" id="code" readonly spellcheck="false"></textarea><div class="row"><button type="button" id="copy">Copiar código</button><span id="status" role="status"></span></div></div></div></section></main>
+  <footer><div class="wrap"><a href="./Projeto%20JS/tab_geral.html">Exercício original de carregamento</a></div></footer>
+</body>
+</html>
