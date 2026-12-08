@@ -17,3 +17,7 @@ Vitrine de loaders em CSS com prévia ao vivo e código pronto para copiar.
 ## Versão original
 
 [Abrir a versão original](./Projeto%20JS/tab_geral.html).
+
+## Túnel hiperespacial
+
+A experiência principal projeta estrelas em perspectivas diferentes usando Canvas 2D. Os controles mudam a velocidade de dobra, o número de estrelas e a cor dos feixes. Um toque desloca o ponto de fuga. A animação pausa fora da tela, em abas ocultas e quando o usuário a pausa. Com movimento reduzido, o túnel permanece estático e os controles continuam disponíveis. Os quatro loaders CSS preservam prévia, velocidade, pausa e cópia de HTML e CSS.

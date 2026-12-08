@@ -9,8 +9,21 @@
   <script src="./app.js" defer></script>
 </head>
 <body>
-  <header class="top"><div class="wrap nav"><a class="brand" href="./">Tela de Carregamento</a><nav aria-label="Navegação principal"><a href="#laboratorio">Laboratório</a><a href="./Projeto%20JS/tab_geral.html">Exercício de origem</a></nav></div></header>
-  <main class="wrap"><section class="hero" aria-labelledby="title"><p class="kicker">Laboratório de CSS</p><h1 id="title">Tela de carregamento</h1><p>Escolha uma animação, ajuste a velocidade e copie o HTML e CSS da prévia.</p><div><a class="button" href="#laboratorio">Experimentar loaders</a></div></section><section class="section" id="laboratorio"><h2>Laboratório</h2><div class="controls"><label>Estilo<select id="style"><option value="ring">Anel</option><option value="dots">Pontos</option><option value="bars">Barras</option><option value="pulse">Pulso</option></select></label><label>Velocidade <output id="speed-label" for="speed">1×</output><input id="speed" type="range" min="0.5" max="2" step="0.1" value="1"></label></div><div class="grid"><div class="panel stage"><div id="preview"></div><button type="button" id="pause" class="secondary" aria-pressed="false">Pausar animação</button></div><div class="panel"><label for="code">HTML e CSS</label><textarea rows="13" id="code" readonly spellcheck="false"></textarea><div class="row"><button type="button" id="copy">Copiar código</button><span id="status" role="status"></span></div></div></div></section></main>
+  <header class="top"><div class="wrap nav"><a class="brand" href="./">Tela de Carregamento</a><nav aria-label="Navegação principal"><a href="#hiperespaco">Túnel</a><a href="#laboratorio">Loaders CSS</a><a href="./Projeto%20JS/tab_geral.html">Exercício de origem</a></nav></div></header>
+  <main class="wrap"><section class="instrument" id="hiperespaco" aria-labelledby="title">
+  <div class="instrument-head"><div><p class="signal">Instrumento / 01</p><h1 id="title">Túnel hiperespacial</h1></div><p>Instrumento de dobra espacial. Mova o ponteiro ou toque no visor para orientar o ponto de fuga.</p></div>
+  <div class="monitor">
+    <canvas id="tunnel" aria-label="Projeção tridimensional de estrelas entrando no campo de visão" role="img"></canvas>
+    <div class="reticle" aria-hidden="true">+</div>
+  </div>
+  <div class="rack" aria-label="Controles do túnel">
+    <label>Velocidade de dobra <output id="warp-value" for="warp">1,5×</output><input id="warp" type="range" min=".25" max="5" step=".25" value="1.5"></label>
+    <label>Densidade <output id="density-value" for="density">240 estrelas</output><input id="density" type="range" min="60" max="520" step="20" value="240"></label>
+    <label>Cor do feixe <input id="beam" type="color" value="#00f0ff"></label>
+    <button id="tunnel-pause" type="button" aria-pressed="false">Pausar túnel</button>
+  </div>
+</section>
+<section class="section" id="laboratorio"><h2>Banco de loaders CSS</h2><div class="controls"><label>Estilo<select id="style"><option value="ring">Anel</option><option value="dots">Pontos</option><option value="bars">Barras</option><option value="pulse">Pulso</option></select></label><label>Velocidade <output id="speed-label" for="speed">1×</output><input id="speed" type="range" min="0.5" max="2" step="0.1" value="1"></label></div><div class="grid"><div class="panel stage"><div id="preview"></div><button type="button" id="pause" class="secondary" aria-pressed="false">Pausar animação</button></div><div class="panel"><label for="code">HTML e CSS</label><textarea rows="13" id="code" readonly spellcheck="false"></textarea><div class="row"><button type="button" id="copy">Copiar código</button><span id="status" role="status"></span></div></div></div></section></main>
   <footer><div class="wrap"><a href="./Projeto%20JS/tab_geral.html">Exercício original de carregamento</a></div></footer>
 </body>
 </html>
