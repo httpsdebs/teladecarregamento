@@ -4,7 +4,7 @@ Vitrine de loaders em CSS com prévia ao vivo e código pronto para copiar.
 
 ## O que mudou
 
-- Quatro animações: anel, pontos, barras e pulso.
+- Seis loaders autorais com ajuste de cor e escala.
 - Controle de velocidade, pausa e prévia que respeita a preferência por movimento reduzido.
 - Cópia do HTML e do CSS gerados para a configuração atual.
 
@@ -20,4 +20,10 @@ Vitrine de loaders em CSS com prévia ao vivo e código pronto para copiar.
 
 ## Túnel hiperespacial
 
-A experiência principal projeta estrelas em perspectivas diferentes usando Canvas 2D. Os controles mudam a velocidade de dobra, o número de estrelas e a cor dos feixes. Um toque desloca o ponto de fuga. A animação pausa fora da tela, em abas ocultas e quando o usuário a pausa. Com movimento reduzido, o túnel permanece estático e os controles continuam disponíveis. Os quatro loaders CSS preservam prévia, velocidade, pausa e cópia de HTML e CSS.
+A experiência principal projeta estrelas em perspectivas diferentes usando Canvas 2D. Os controles mudam a velocidade de dobra, o número de estrelas e a cor dos feixes. Um toque desloca o ponto de fuga. A animação pausa fora da tela, em abas ocultas e quando o usuário a pausa. Com movimento reduzido, o túnel permanece estático e os controles continuam disponíveis. Os seis loaders têm prévia, velocidade, pausa e cópia de HTML e CSS.
+
+## Dobra espacial e banco de loaders
+
+O túnel combina um shader WebGL para o vórtice e Canvas 2D para estrelas em perspectiva. Quando WebGL não está disponível, o vórtice usa Canvas. A dobra vai de 1× a 10× e modula a aceleração, os feixes, a aberração cromática e uma simulação visual do desvio Doppler. O som da turbina é sintetizado em Web Audio e só toca se for ligado no cabeçalho.
+
+O banco oferece Núcleo Quântico, Mercúrio Líquido, Matriz Isométrica, Hélice de DNA, Glitch Espectral e Órbita Gravitacional. Ajuste cor, escala e velocidade. O botão de cópia gera um trecho HTML/CSS independente e inclui movimento reduzido.

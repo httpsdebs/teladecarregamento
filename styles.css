@@ -38,3 +38,21 @@ button:hover {border-color:var(--beam);}
 footer {border-top:1px solid var(--line);padding:1rem 0;}
 @media(max-width:690px) {.instrument-head,.grid {grid-template-columns:1fr;}.rack {grid-template-columns:repeat(2,minmax(0,1fr));}.instrument-head p:last-child {margin-top:0;}}
 @media(max-width:360px) {.controls {grid-template-columns:1fr;}}
+
+.audio-switch { font:inherit; padding:.24rem .45rem; border:1px solid currentColor; border-radius:0; background:transparent; color:inherit; cursor:pointer; font-size:.76rem; }
+@media (pointer:fine) { body { cursor:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2224%22%20height%3D%2224%22%3E%3Cpath%20d%3D%22M12%202l10%2010-10%2010L2%2012zM7%2012h10M12%207v10%22%20fill%3D%22none%22%20stroke%3D%22%23111827%22%20stroke-width%3D%224%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M12%202l10%2010-10%2010L2%2012zM7%2012h10M12%207v10%22%20fill%3D%22none%22%20stroke%3D%22%2300f0ff%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E") 12 12, auto; } }
+
+:root {background:#020204;--purple:#ec4899;--line:#665176;}
+.monitor {background:#020204;border-color:#ec4899;outline-color:#4a1b3d;}
+#vortex {position:absolute;inset:0;width:100%;height:100%;pointer-events:none;}
+#tunnel {position:relative;background:transparent;}
+#doppler {position:absolute;right:.55rem;top:.45rem;background:#020204b8;border-left:2px solid #ec4899;padding:.25rem .43rem;font-size:.74rem;pointer-events:none;}
+#preview.background-tab * {animation-play-state:paused!important;}
+.controls {grid-template-columns:repeat(4,minmax(0,1fr));}
+.stage {isolation:isolate;overflow:hidden;}
+@media(max-width:680px) {.controls {grid-template-columns:repeat(2,minmax(0,1fr));}}
+.top .nav {display:grid;grid-template-columns:minmax(0,1fr) auto;border-inline:1px solid #665176;padding:.55rem;}
+.top nav {display:flex;justify-content:flex-end;gap:.3rem;}
+.top nav a,.top .audio-switch {text-decoration:none;font-size:.76rem;border:1px solid #665176;background:#161021;padding:.25rem .4rem;}
+.top .audio-switch {color:#ffd0e8;}
+@media(max-width:560px) {.top .nav {grid-template-columns:1fr;}.top nav {justify-content:flex-start;}}
