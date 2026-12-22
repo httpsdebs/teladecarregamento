@@ -9,6 +9,10 @@
 Galeria de seis animações de carregamento em um túnel 3D.<br>
 Ajuste a cor e a velocidade para comparar os efeitos.
 
+## Interação
+
+Mantenha o controle de dobra espacial pressionado para acelerar no túnel WebGL2. Solte para disparar o salto.
+
 ## Tecnologias
 
 JavaScript, WebGL2, CSS.
