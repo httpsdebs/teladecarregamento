@@ -1,16 +1,27 @@
-# Tela de Carregamento
+![Carregamento — Seis animações em WebGL2](./assets/cover.svg)
 
-Túnel WebGL2 com banco de seis animações de carregamento.
+# Carregamento
+
+**[Demonstração ao vivo (GitHub Pages)](https://httpsdebs.github.io/teladecarregamento/)**
+
+## O que é
+
+Galeria de seis animações de carregamento em um túnel 3D.<br>
+Ajuste a cor e a velocidade para comparar os efeitos.
+
+## Tecnologias
+
+JavaScript, WebGL2, CSS.
+
+## Execução local
+
+Na raiz do repositório, execute `python3 -m http.server 8000` e abra [localhost:8000](http://localhost:8000/).
 
 ## O que faz
 
 - Controla cor, velocidade e densidade do túnel.
 - Ajusta os loaders e permite copiar trechos HTML e CSS.
 - Simula uma inicialização em tela cheia.
-
-**Tecnologias** · JavaScript, WebGL2, Canvas e CSS
-
-**Como abrir ou rodar** · Abra a página do [GitHub Pages](https://httpsdebs.github.io/teladecarregamento/).
 
 **Fontes e créditos** · Túnel e loaders renderizados pelo código do projeto.
 
